@@ -20,3 +20,6 @@
 
 ### [[☰|5.-Laravel-eCommerce.md]] 5. Laravel-eCommerce.md
 0. [[Getting started|5.1.-Getting-started]]
+
+### [[☰|6.-PHP.md]] 6. PHP.md
+0. [[Upgrade|6.1.-Upgrade]]
