@@ -17,9 +17,14 @@
 ### [[☰|4.-Phpstorm.md]] 4. Phpstorm.md
 0. [[Setups|4.1.-Setups]]
 0. [[Refactoring|4.2.-Refactoring]]
+0. [[Laravel with PhpStorm|4.3.-Laravel-with-PhpStorm]]
 
 ### [[☰|5.-Laravel-eCommerce.md]] 5. Laravel-eCommerce.md
 0. [[Getting started|5.1.-Getting-started]]
 
 ### [[☰|6.-PHP.md]] 6. PHP.md
 0. [[Upgrade|6.1.-Upgrade]]
+0. [[Php CS Fixer|6.2.-Php-CS-Fixer]]
+
+### [[☰|7.-CodeIgniter.md]] 7. CodeIgniter.md
+0. [[Upgrade to 3.0|7.1.-Upgrade-to-3.0]]
