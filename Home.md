@@ -10,6 +10,7 @@
 0. [[Laravel Fundamentals 2|2.2.-Laravel-Fundamentals-2]]
 0. [[Laravel Fundamentals 3|2.3.-Laravel-Fundamentals-3]]
 0. [[Carbon|2.4.-Carbon]]
+0. [[Easy Laravel5 1|2.5.-Easy-Laravel5-1]]
 
 ### [[☰|3.-Composer.md]] 3. Composer.md
 0. [[Basics|3.1.-Basics]]
@@ -28,3 +29,6 @@
 
 ### [[☰|7.-CodeIgniter.md]] 7. CodeIgniter.md
 0. [[Upgrade to 3.0|7.1.-Upgrade-to-3.0]]
+
+### [[☰|8.-Guard.md]] 8. Guard.md
+0. [[Using Guard in PHP|8.1.-Using-Guard-in-PHP]]
