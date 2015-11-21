@@ -1,9 +1,8 @@
 
-### [[☰|1.-Codeception.md]] 1. Codeception.md
-0. [[Codeception Basics|1.1.-Codeception-Basics]]
-0. [[Codeception and database|1.2.-Codeception-and-database]]
-0. [[Codeception Framework usage|1.3.-Codeception-Framework-usage]]
-0. [[Codeception Selenium|1.4.-Codeception-Selenium]] ⚑
+### [[☰|1.-PHP.md]] 1. PHP.md
+0. [[Upgrade|6.1.-Upgrade]]
+0. [[PSR 2 and Php CS Fixer|6.2.-PSR-2-and-Php-CS-Fixer]]
+0. [[Virtual Hosts|6.3.-Virtual-Hosts]]
 
 ### [[☰|2.-Laravel.md]] 2. Laravel.md
 0. [[Laravel Fundamentals 1|2.1.-Laravel-Fundamentals-1]]
@@ -23,10 +22,11 @@
 ### [[☰|5.-Laravel-eCommerce.md]] 5. Laravel-eCommerce.md
 0. [[Getting started|5.1.-Getting-started]]
 
-### [[☰|6.-PHP.md]] 6. PHP.md
-0. [[Upgrade|6.1.-Upgrade]]
-0. [[PSR 2 and Php CS Fixer|6.2.-PSR-2-and-Php-CS-Fixer]]
-0. [[Virtual Hosts|6.3.-Virtual-Hosts]]
+### [[☰|6.-Codeception.md]] 6. Codeception.md
+0. [[Codeception Basics|1.1.-Codeception-Basics]]
+0. [[Codeception and database|1.2.-Codeception-and-database]]
+0. [[Codeception Framework usage|1.3.-Codeception-Framework-usage]]
+0. [[Codeception Selenium|1.4.-Codeception-Selenium]] ⚑
 
 ### [[☰|7.-CodeIgniter.md]] 7. CodeIgniter.md
 0. [[Upgrade to 3.0|7.1.-Upgrade-to-3.0]]
