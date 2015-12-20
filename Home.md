@@ -4,12 +4,8 @@
 0. [[PSR 2 and Php CS Fixer|6.2.-PSR-2-and-Php-CS-Fixer]]
 0. [[Virtual Hosts|6.3.-Virtual-Hosts]]
 
-### [[☰|2.-Laravel.md]] 2. Laravel.md
-0. [[Laravel Fundamentals 1|2.1.-Laravel-Fundamentals-1]]
-0. [[Laravel Fundamentals 2|2.2.-Laravel-Fundamentals-2]]
-0. [[Laravel Fundamentals 3|2.3.-Laravel-Fundamentals-3]]
-0. [[Carbon|2.4.-Carbon]]
-0. [[Easy Laravel5 1|2.5.-Easy-Laravel5-1]]
+### [[☰|2.-PHP7.md]] 2. PHP7.md
+0. [[Up And Running|2.1.-Up-And-Running]]
 
 ### [[☰|3.-Composer.md]] 3. Composer.md
 0. [[Basics|3.1.-Basics]]
